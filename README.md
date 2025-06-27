@@ -47,12 +47,16 @@ This project is fully built and runs on **Google Colab**, using **Groq's LLaMA-3
 Replace the placeholder in this line with your actual Groq API key:
 
 groq_api_key=""
+
 You can get your key from https://console.groq.com/
 
 ## 🧠 Prompt Template
 You are a compassionate mental health chatbot. Respond thoughtfully to the following question:
+
 {context}
+
 User: {question}
+
 Chatbot:
 
 ## 📝 Example Use Case
@@ -70,13 +74,19 @@ Get clear, helpful, document-aware responses from the chatbot.
 
 ## ⚠️ Disclaimer
 This chatbot is for general mental health education purposes only.
+
 It is not a substitute for professional diagnosis or therapy.
+
 If you are in distress or crisis, please seek help from a licensed mental health professional.
 
 ## 🙌 Acknowledgements
 LangChain
+
 Groq LLaMA-3.3-70B
+
 ChromaDB
+
 HuggingFace Transformers
+
 Gradio
 
