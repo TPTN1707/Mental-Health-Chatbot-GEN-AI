@@ -1,4 +1,4 @@
-# 🧠 Mental Health Chatbot 🤖 (Google Colab)
+# 🧠 Mental Health Chatbot 🤖 
 
 A compassionate AI chatbot designed to assist with mental well-being by answering user questions based on uploaded mental health documents (PDFs).  
 This project is fully built and runs on **Google Colab**, using **Groq's LLaMA-3.3-70B**, **LangChain**, **ChromaDB**, and **Gradio**.
