@@ -90,3 +90,7 @@ HuggingFace Transformers
 
 Gradio
 
+## Improvements
+- Added vectorstore optimization
+- Improved prompt engineering
+- Enhanced chatbot response accuracy
